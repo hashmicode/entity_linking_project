@@ -1,0 +1,56 @@
+{
+    "aida_conll_evaluate": {
+        "testa": {
+            "entity_linking": {
+                "macro": {
+                    "f1": 89.925,
+                    "precision": 90.441,
+                    "recall": 90.364
+                },
+                "micro": {
+                    "f1": 91.208,
+                    "precision": 91.265,
+                    "recall": 91.151
+                }
+            },
+            "mention_detection": {
+                "macro": {
+                    "f1": 94.446,
+                    "precision": 94.961,
+                    "recall": 94.930
+                },
+                "micro": {
+                    "f1": 95.302,
+                    "precision": 95.362,
+                    "recall": 95.243
+                }
+            }
+        },
+        "testb": {
+            "entity_linking": {
+                "macro": {
+                    "f1": 86.401,
+                    "precision": 87.758,
+                    "recall": 86.432
+                },
+                "micro": {
+                    "f1": 84.693,
+                    "precision": 85.711,
+                    "recall": 83.699
+                }
+            },
+            "mention_detection": {
+                "macro": {
+                    "f1": 91.545,
+                    "precision": 93.101,
+                    "recall": 91.413
+                },
+                "micro": {
+                    "f1": 92.627,
+                    "precision": 93.740,
+                    "recall": 91.539
+                }
+            }
+        }
+    }
+}

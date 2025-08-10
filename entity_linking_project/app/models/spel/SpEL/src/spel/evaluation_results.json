@@ -1,0 +1,44 @@
+{
+    "wikipedia_evaluate": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "f05": 0.0,
+        "num_proposed": 0,
+        "num_correct": 0,
+        "num_gold": 0,
+        "subword_eval": {
+            "activation_threshold": 0.5,
+            "vocab_index_of_o": 0,
+            "total_predictions": 0.0,
+            "correct_predictions": 0.0,
+            "total_true_predictions": 0.0,
+            "correct_true_predictions": 0.0,
+            "total_false_predictions": 0.0,
+            "correct_false_predictions": 0.0
+        }
+    },
+    "fine_tuned_evaluate": {
+        "precision": 0.920637780380146,
+        "recall": 0.9193127642349554,
+        "f1": 0.91997479521109,
+        "f05": 0.6899810964083176,
+        "num_proposed": 11101,
+        "num_correct": 10220,
+        "num_gold": 11117,
+        "subword_eval": {
+            "activation_threshold": 0.5,
+            "vocab_index_of_o": 0,
+            "total_predictions": 68426.0,
+            "correct_predictions": 67296.0,
+            "total_true_predictions": 11891.0,
+            "correct_true_predictions": 11324.0,
+            "total_false_predictions": 56535.0,
+            "correct_false_predictions": 55972.0
+        }
+    },
+    "aida_conll_evaluate": {
+        "testa": "Evaluated model for set: testa (Entity Linking)\n\tMacro evaluation results: F1: 89.925%\tP: 90.441%\t R: 90.364%\n\tMicro evaluation results: F1: 91.208%\tP: 91.265%\t R: 91.151%\nEvaluated model for set: testa (Mention Detection)\n\tMacro evaluation results: F1: 94.446%\tP: 94.961%\t R: 94.930%\n\tMicro evaluation results: F1: 95.302%\tP: 95.362%\t R: 95.243%",
+        "testb": "Evaluated model for set: testb (Entity Linking)\n\tMacro evaluation results: F1: 86.401%\tP: 87.758%\t R: 86.432%\n\tMicro evaluation results: F1: 84.693%\tP: 85.711%\t R: 83.699%\nEvaluated model for set: testb (Mention Detection)\n\tMacro evaluation results: F1: 91.545%\tP: 93.101%\t R: 91.413%\n\tMicro evaluation results: F1: 92.627%\tP: 93.740%\t R: 91.539%"
+    }
+}
