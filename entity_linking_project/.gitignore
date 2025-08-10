@@ -1,0 +1,23 @@
+__pycache__/
+env/
+*.pyc
+.env
+data/
+app/spel/SpEL/resources/data/
+app/refined/ReFinED/src/refined/offline_data_generation/
+app/refined/ReFinED/example_scripts/
+venv/
+*.pt
+*.ckpt
+*.pth
+*.model
+app/spel/SpEL/.checkpoints/
+app/spel/SpEL/resources/models/
+# macOS system files
+.DS_Store
+
+# IDE-specific files
+.idea/
+*.pt
+*.dylib
+*.zip
